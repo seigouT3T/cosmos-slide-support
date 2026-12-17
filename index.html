@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>コスモスライド / Cosmos Slide — サポート / Support</title>
+<meta name="description" content="同じ星をくっつけて、月から太陽まで育てるスワイプパズル。iOS向け。">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --surface: #f3f6fa;
+    --fg: #16202c;
+    --muted: #586678;
+    --line: #e1e7ee;
+    --accent: #6a3fd0;
+    --gold: #b7860b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1d0f45; --surface: #2a1a5e; --fg: #f1ecff;
+      --muted: #b9a9e0; --line: #3b2a78; --accent: #c9b0ff; --gold: #ffd43b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px 80px;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+
+  header { text-align: center; margin-bottom: 44px; }
+  .logo { display: flex; gap: 6px; justify-content: center; align-items: center; margin-bottom: 16px; }
+  .logo i { border-radius: 50%; display: block; }
+  h1 { font-size: 2.2rem; margin: 0; letter-spacing: -0.02em; font-weight: 800; }
+  .tagline { color: var(--muted); margin-top: 6px; font-weight: 600; }
+
+  h2 { font-size: 1.2rem; margin: 44px 0 10px; padding-top: 24px; border-top: 1px solid var(--line); }
+  h3 { font-size: 1rem; margin: 22px 0 4px; }
+  p, ul, ol { margin: 10px 0; }
+  ul, ol { padding-left: 1.4em; }
+  li { margin: 6px 0; }
+
+  .lead {
+    background: var(--surface);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 0 10px 10px 0;
+  }
+  .contact {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 24px;
+  }
+  code {
+    background: color-mix(in srgb, var(--fg) 8%, transparent);
+    padding: 2px 6px; border-radius: 5px; font-size: 0.9em;
+  }
+  .lang-sep { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; text-align: center; }
+  a { color: var(--accent); }
+</style>
+
+</head>
+<body>
+<main>
+
+  <header>
+    <div class="logo" aria-hidden="true"><i style="width:10px;height:10px;background:#d3d3da"></i><i style="width:12px;height:12px;background:#b89878"></i><i style="width:13px;height:13px;background:#d9623b"></i><i style="width:15px;height:15px;background:#f0c674"></i><i style="width:16px;height:16px;background:#4a86e8"></i><i style="width:18px;height:18px;background:#4f6ff0"></i><i style="width:19px;height:19px;background:#9fe0f0"></i><i style="width:21px;height:21px;background:#e8c98a"></i><i style="width:25px;height:25px;background:#d9a070"></i><i style="width:28px;height:28px;background:#ffc93c"></i></div>
+    <h1>コスモスライド</h1>
+    <p class="tagline">同じ星をくっつけて、月から太陽まで育てよう</p>
+  </header>
+
+  <p class="lead">
+    画面をスワイプして盤面の星をすべらせ、同じ星どうしをくっつけて大きな星に育てていくパズルです。
+    月から始まって、本物の大きさの順に、いちばん大きな太陽をめざします。
+  </p>
+
+  <h2>遊び方</h2>
+  <ol>
+    <li>上下左右にスワイプすると、盤面の星がいっせいにすべります</li>
+    <li>同じ星どうしがぶつかると合体して、ひとつ大きな星になります</li>
+    <li>月 → 水星 → 火星 → 金星 → 地球 → 海王星 → 天王星 → 土星 → 木星 → 太陽 の順に大きくなります</li>
+    <li>盤面がいっぱいになって動かせなくなったらゲームオーバーです</li>
+  </ol>
+
+  <h2>特長</h2>
+  <ul>
+    <li>太陽どうしをくっつけると「超新星爆発」で大きなボーナス</li>
+    <li>新しく生まれた星は「ほしの図鑑」に登録され、タップするとその星のひみつがわかります</li>
+    <li>時間制限なし。途中でアプリを閉じても続きから遊べます</li>
+    <li>Game Center のランキングに対応</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <h3>ランキングに順位が出ません</h3>
+  <p>
+    iPhone の「設定」→「Game Center」でサインインしているか確かめてください。
+    サインインしていなくても、ゲームはすべて遊べます。
+  </p>
+  <h3>データを引き継げますか？</h3>
+  <p>
+    ゲームの記録と図鑑はお使いの端末の中にだけ保存されるため、別の端末への引き継ぎには対応していません。
+    アプリを削除すると記録も消えます。ランキングのベストスコアは Game Center に残ります。
+  </p>
+
+  <h2>お問い合わせ・不具合の報告</h2>
+  <div class="contact">
+    <p style="margin-top:0">
+      不具合のご報告、ご要望、その他のお問い合わせは、次の連絡先までお願いします。
+      返信にはお時間をいただくことがあります。
+    </p>
+    <p style="margin-bottom:0"><a href="mailto:slinghunt.support@icloud.com"><code>slinghunt.support@icloud.com</code></a></p>
+  </div>
+  <p>
+    不具合のご報告の際は、<strong>お使いの機種とiOSのバージョン</strong>、
+    <strong>どの操作で起きたか</strong>を添えていただけると助かります。
+  </p>
+
+  <h2>プライバシー</h2>
+  <p>
+    開発者は個人情報を収集しません。ランキングに参加すると、ベストスコアが Apple の Game Center に送られます。
+    詳しくは <a href="./privacy.html">プライバシーポリシー</a> をご覧ください。
+  </p>
+
+  <h2 class="lang-sep">English</h2>
+
+  <p class="lead">
+    Swipe to slide the stars on the board and merge matching stars into bigger ones.
+    Start with the Moon and grow your stars in order of their real size, all the way to the Sun.
+  </p>
+
+  <h3>How to play</h3>
+  <ol>
+    <li>Swipe up, down, left or right to slide every star on the board</li>
+    <li>When two matching stars bump into each other, they merge into a bigger one</li>
+    <li>Stars grow in this order: Moon → Mercury → Mars → Venus → Earth → Neptune → Uranus → Saturn → Jupiter → Sun</li>
+    <li>The game ends when the board is full and nothing can move</li>
+  </ol>
+
+  <h3>Features</h3>
+  <ul>
+    <li>Merge two Suns to set off a Supernova for a big bonus</li>
+    <li>Every new star is added to your Star Collection. Tap a star to learn a fun fact about it</li>
+    <li>No timer, and your game is saved so you can pick up where you left off</li>
+    <li>Game Center leaderboard</li>
+  </ul>
+
+  <h3>FAQ</h3>
+  <p>
+    <strong>My rank doesn't show on the leaderboard.</strong>
+    Check that you are signed in under Settings → Game Center on your iPhone. Every part of the game still works while signed out.
+  </p>
+  <p>
+    <strong>Can I move my progress to another device?</strong>
+    Your game and Star Collection are saved only on your device, so they can't be transferred, and they are deleted if you delete the app.
+    Your best score on the leaderboard stays in Game Center.
+  </p>
+
+  <h3>Support</h3>
+  <p>
+    For bug reports, requests, or any other questions, please get in touch at
+    <a href="mailto:slinghunt.support@icloud.com"><code>slinghunt.support@icloud.com</code></a>. Replies may take some time.
+  </p>
+  <p>
+    When reporting a bug, it helps to include <strong>your device model and iOS version</strong>,
+    and <strong>what you were doing when it happened</strong>.
+  </p>
+
+  <h3>Privacy</h3>
+  <p>
+    The developer collects no personal data. If you join the leaderboard, your best score is sent to Apple's Game Center.
+    See the <a href="./privacy.html">privacy policy</a> for details.
+  </p>
+
+  <footer>
+    コスモスライド / Cosmos Slide — 月から太陽まで、星を育てるパズル / A puzzle where you grow stars from the Moon to the Sun.
+  </footer>
+
+</main>
+</body>
+</html>
